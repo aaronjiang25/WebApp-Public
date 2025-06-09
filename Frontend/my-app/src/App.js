@@ -1,11 +1,11 @@
 import "./App.css";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import Dashboard from "./Pages/Dashboard";
-import SignIn from "./Pages/SignIn";
-import SignUp from "./Pages/SignUp";
+import Dashboard from "./pages/Dashboard";
+import SignIn from "./pages/SignIn";
+import SignUp from "./pages/SignUp";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
-import GameSearchPage from "./Pages/GameSearchPage";
+import GameSearchPage from "./pages/GameSearchPage";
 function App() {
   return (
     <BrowserRouter>
