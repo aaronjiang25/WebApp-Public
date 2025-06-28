@@ -3,6 +3,10 @@ import React, { useEffect } from "react";
 import { matchRoutes } from "react-router-dom";
 
 function SignUp() {
+  // use state for both form data and error message
+
+  // use fetch send data to the backend
+
   return (
     <div class="tab-content signup-content">
       <h1 className="ml-5">
