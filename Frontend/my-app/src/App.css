@@ -24,6 +24,23 @@
   color: white;
 }
 
+/* Layout wrapper that grows with content */
+.app-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Main grows to push footer down, but allows full scroll */
+.main-content {
+  flex-grow: 1;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+
 .App-link {
   color: #61dafb;
 }
