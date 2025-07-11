@@ -1,13 +1,11 @@
-import pg from 'pg';
 import express from 'express';
 import dotenv from 'dotenv';
 import axios, {isCancel, AxiosError} from 'axios';
 import cors from 'cors';
-
+import pool from './db/index.js';
 
 dotenv.config();
 
-const { Pool } = pg;
 const app = express();
 app.use(cors());
 app.use(express.json());
@@ -15,13 +13,6 @@ const API_URL = "https://api.rawg.io/api/games";
 const API_KEY = process.env.API_KEY; 
 
 
-const pool = new Pool({
-    host: process.env.DB_HOST,
-    port: process.env.DB_PORT,
-    user: process.env.DB_USER,
-    password: process.env.DB_PASSWORD,
-    database: process.env.DB_NAME
-});
 
 // PostgreSQL connection check
 pool.connect()
