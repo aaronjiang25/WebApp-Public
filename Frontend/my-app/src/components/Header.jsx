@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 function Header() {
   return (
     <header class="p-3  text-white" style={{ background: "#b88bdf" }}>
@@ -5,9 +7,9 @@ function Header() {
         <div class="d-flex flex-wrap align-items-center  justify-content-between  ">
           <ul class="nav col-12 col-lg-auto me-lg-auto mb-2 justify-content-center mb-md-0">
             <li>
-              <a href="#" class="nav-link px-2 text-white">
+              <Link to="/Dashboard" class="nav-link px-2 text-white">
                 Home
-              </a>
+              </Link>
             </li>
             <li>
               <a href="#" class="nav-link px-2 text-white">
@@ -23,6 +25,11 @@ function Header() {
               <a href="#" class="nav-link px-2 text-white">
                 Thread
               </a>
+            </li>
+            <li>
+              <Link to="/Search" class="nav-link px-2 text-white">
+                Search
+                </Link>
             </li>
           </ul>
 
