@@ -9,16 +9,21 @@ import GameSearchPage from "./pages/GameSearchPage";
 function App() {
   return (
     <BrowserRouter>
-      <Header />
-      <Routes>
-        <Route path="/" element={<Dashboard />}></Route>
-        <Route path="Signin" element={<SignIn />}></Route>
-        <Route path="Signup" element={<SignUp />}></Route>
-        <Route path="Search" element={<GameSearchPage />}></Route>
-      </Routes>
-      <Footer />
+      <div className="app-wrapper">
+        <Header />
+        <main className="main-content">
+          <Routes>
+            <Route path="Dashboard" element={<Dashboard />} />
+            <Route path="Signin" element={<SignIn />} />
+            <Route path="Signup" element={<SignUp />} />
+            <Route path="Search" element={<GameSearchPage />} />
+          </Routes>
+        </main>
+        <Footer />
+      </div>
     </BrowserRouter>
   );
 }
+
 
 export default App;

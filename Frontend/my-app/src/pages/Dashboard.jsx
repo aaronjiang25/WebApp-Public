@@ -1,6 +1,8 @@
+import '../cssFile/dashboard.css'
+
 function Dashboard() {
   return (
-    <div>
+    <div id="center">
       <h1>Dashboard</h1>
     </div>
   );
