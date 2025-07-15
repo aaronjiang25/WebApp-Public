@@ -1,17 +1,14 @@
 import express from 'express';
 import dotenv from 'dotenv';
-import axios, {isCancel, AxiosError} from 'axios';
 import cors from 'cors';
 import pool from './db/index.js';
+import gameRoutes from './routes/GameRoutes.js'
 
 dotenv.config();
 
 const app = express();
 app.use(cors());
 app.use(express.json());
-const API_URL = "https://api.rawg.io/api/games";
-const API_KEY = process.env.API_KEY; 
-
 
 
 // PostgreSQL connection check
@@ -40,40 +37,14 @@ pool.connect()
 
 // getData();
 
+app.use('/api/games', gameRoutes);
 
-
-app.get('/api/games/search', async (req, res) => {
-    const query = req.query.query;
-    if (!query) {
-      return res.status(400).json({ error: 'Missing query parameter' });
-    }
   
-    try {
-        console.log(`Calling RAWG with: ${API_URL}?key=${API_KEY}&search=${query}`);
-        const response = await axios.get(API_URL, {
-        params: {
-          key: API_KEY,
-          search: query
-        }
-      });
-      res.json(response.data.results);
-    } 
-    catch (err) {
-        console.error('RAWG API error:', err?.response?.data || err.message || err);
-        res.status(500).json({ error: 'Failed to fetch games from RAWG API' });
-    }      
-  });
-  
-  // Start server
-  const PORT = process.env.PORT || 3001;
-  app.listen(PORT, () => {
-    console.log(`Server running on port ${PORT}`);
-  });
-
-
-
-
-
+// Start server
+const PORT = process.env.PORT || 3001;
+app.listen(PORT, () => {
+  console.log(`Server running on port ${PORT}`);
+});
 
 
 
