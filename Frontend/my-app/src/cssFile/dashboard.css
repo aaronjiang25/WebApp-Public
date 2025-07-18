@@ -2,4 +2,9 @@
     display: flex;
     justify-content: center;
     align-items: center;
+    margin-top: 300px;
+}
+
+#center h1{
+    color: white;
 }
