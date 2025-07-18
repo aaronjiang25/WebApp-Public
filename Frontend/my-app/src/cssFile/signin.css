@@ -22,7 +22,13 @@
   min-height: 250px;
   min-width: 400px;
   box-shadow: 10px 5px 10px rgb(87, 85, 85);
+  background-color: #b88bdf;
 }
+
+.tab-content > h1 {
+  color: white
+}
+
 .tab-content > h1 > span {
   color: rgb(120, 153, 247);
 }

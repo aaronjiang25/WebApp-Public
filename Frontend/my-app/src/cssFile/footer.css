@@ -1,0 +1,16 @@
+.footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(0,0,0,.2); /* 50% opacity black */
+    z-index: 1000;                        
+    color: #fff;
+}
+.footer .nav-link {
+    color: rgba(255,255,255,0.9);
+}
+.footer .nav-link:hover {
+    color: #fff;
+}
+  

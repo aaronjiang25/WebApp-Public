@@ -24,14 +24,21 @@
   color: white;
 }
 
-/* Layout wrapper that grows with content */
 .app-wrapper {
+  width: 100%;
+  min-height: 100vh;
   display: flex;
   flex-direction: column;
-  min-height: 100vh;
+  background-image:
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('./assets/gamebackgroundimage.png');
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
 }
 
-/* Main grows to push footer down, but allows full scroll */
+
+
 .main-content {
   flex-grow: 1;
   padding: 1.5rem;

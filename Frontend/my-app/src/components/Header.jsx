@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 
 function Header() {
   return (
-    <header class="p-3  text-white" style={{ background: "#b88bdf" }}>
+    <header class="p-3 text-white" style={{ background: "#b88bdf" }}>
       <div class="container-fluid">
         <div class="d-flex flex-wrap align-items-center  justify-content-between  ">
           <ul class="nav col-12 col-lg-auto me-lg-auto mb-2 justify-content-center mb-md-0">
