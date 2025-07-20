@@ -54,3 +54,8 @@ form > button {
 .signup-content > h1 {
   margin-left: 20px;
 }
+
+#warningMessageBox {
+  text-align: center;
+  margin-top: 10px;
+}

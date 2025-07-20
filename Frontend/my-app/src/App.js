@@ -6,6 +6,7 @@ import SignUp from "./pages/SignUp";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import GameSearchPage from "./pages/GameSearchPage";
+import Home from "./pages/Home";
 function App() {
   return (
     <BrowserRouter>
@@ -17,6 +18,7 @@ function App() {
             <Route path="Signin" element={<SignIn />} />
             <Route path="Signup" element={<SignUp />} />
             <Route path="Search" element={<GameSearchPage />} />
+            <Route path="Home" element={<Home />} />
           </Routes>
         </main>
         <Footer />
@@ -24,6 +26,5 @@ function App() {
     </BrowserRouter>
   );
 }
-
 
 export default App;

@@ -3,6 +3,7 @@ import dotenv from "dotenv";
 import axios, { isCancel, AxiosError } from "axios";
 import cors from "cors";
 import pool from "./db/index.js";
+import AuthRoutes from "./routes/AuthRoutes.js";
 
 dotenv.config();
 
@@ -11,6 +12,7 @@ app.use(cors());
 app.use(express.json());
 const API_URL = "https://api.rawg.io/api/games";
 const API_KEY = process.env.API_KEY;
+console.log(API_KEY);
 
 // PostgreSQL connection check
 pool
@@ -29,6 +31,8 @@ pool
 //     }
 
 // getData();
+
+app.use("/auth/users", AuthRoutes);
 
 app.get("/api/games/search", async (req, res) => {
   const query = req.query.query;

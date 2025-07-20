@@ -51,3 +51,8 @@ form > button {
 .signin-content > h1 {
   margin-left: 80px;
 }
+
+#warningMessageBox {
+  text-align: center;
+  margin-top: 10px;
+}
