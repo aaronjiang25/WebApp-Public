@@ -20,7 +20,6 @@ function SignIn() {
   }
 
   async function OnSubmit(e) {
-    debugger;
     e.preventDefault();
 
     if (formData.email === "" || formData.password === "") {
@@ -39,7 +38,10 @@ function SignIn() {
     if (response.status === 200) {
       // redirect to main page and get the jwt token
       // add the token to session storage
-      console.log(response);
+      let token = await response.json();
+
+      sessionStorage.setItem("token", token.jwt_token);
+
       navigate("/Home");
     } else if (response.status === 401) {
       // navigate to the sign up page

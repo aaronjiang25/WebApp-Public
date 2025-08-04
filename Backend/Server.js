@@ -4,7 +4,7 @@ import axios, { isCancel, AxiosError } from "axios";
 import cors from "cors";
 import pool from "./db/index.js";
 import AuthRoutes from "./routes/AuthRoutes.js";
-
+import AuthToken from "./middleware/AuthMiddlware.js";
 dotenv.config();
 
 const app = express();
@@ -33,6 +33,8 @@ pool
 // getData();
 
 app.use("/auth/users", AuthRoutes);
+
+app.use(AuthToken);
 
 app.get("/api/games/search", async (req, res) => {
   const query = req.query.query;
