@@ -12,9 +12,9 @@ function Header() {
               </Link>
             </li>
             <li>
-              <a href="#" class="nav-link px-2 text-white">
+              <Link to="/Games" class="nav-link px-2 text-white">
                 Games
-              </a>
+              </Link>
             </li>
             <li>
               <a href="#" class="nav-link px-2 text-white">
