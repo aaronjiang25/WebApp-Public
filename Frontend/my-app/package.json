@@ -2,6 +2,7 @@
   "name": "my-app",
   "version": "0.1.0",
   "private": true,
+  "proxy": "http://localhost:3001",
   "dependencies": {
     "bootstrap": "^5.3.6",
     "cra-template": "1.2.0",
@@ -35,4 +36,5 @@
       "last 1 safari version"
     ]
   }
+  
 }
